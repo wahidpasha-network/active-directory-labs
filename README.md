@@ -1,28 +1,40 @@
 # Active Directory Labs
 
-Active Directory learning notes by **Wahid Pasha**, Network Engineer / IT Support Engineer.
+Practical lab notes by **Wahid Pasha**, Network / IT Support Engineer based in Riyadh, Saudi Arabia.
 
-## Topics I Am Learning
-- Domain and Domain Controller basics
-- Users, groups and Organizational Units (OUs)
-- Group Policy basics
-- DNS role in Active Directory
-- Password reset and account unlock support
-- Joining a computer to a domain
+## Topics
 
-## Key Concepts
-- **Domain Controller:** Server that authenticates users and computers.
-- **OU:** Container used to organize users, computers and policies.
-- **Group:** Used to assign permissions to multiple users together.
-- **Group Policy:** Settings applied to users and computers in a domain.
-- **DNS:** Helps clients find domain services and servers.
+### 1. Users & Groups
+- Create user accounts with naming standards
+- Security groups for departments and permissions
+- Add/remove users from groups
+- Password reset and account unlock procedure
 
-## Support Checklist
-1. Confirm username and domain.
-2. Check account locked or password expired.
-3. Verify computer is connected to the correct network.
-4. Check DNS server settings.
-5. Test login after password reset/unlock.
-6. Document the ticket and resolution.
+### 2. Organisational Units (OUs)
+- OU structure by department and location
+- Move users and computers into correct OUs
+- Delegate basic administration where required
 
-> Learning notes only. No company or client details are shared here.
+### 3. Group Policy (GPO)
+- Password policy basics
+- Drive mapping and desktop settings
+- Apply GPO to OU and verify with `gpupdate /force` and `gpresult /r`
+
+### 4. DNS with Active Directory
+- AD-integrated DNS zones
+- Client DNS pointing to domain controller
+- Verify with `nslookup` and domain join test
+
+### 5. Common Support Tasks
+| Task | Check |
+|---|---|
+| User cannot log in | Account locked, password expired, Caps Lock, network/DNS |
+| Drive not mapping | Group membership, GPO applied, permissions |
+| PC not joining domain | DNS settings, time sync, credentials, OU permissions |
+
+## Skills Practised
+Active Directory · Users & Groups · OUs · Group Policy · DNS · Windows support
+
+## Author
+Wahid Pasha — Network Engineer, Riyadh, Saudi Arabia  
+GitHub: [@wahidpasha-network](https://github.com/wahidpasha-network)
